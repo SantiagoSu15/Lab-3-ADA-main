@@ -1,0 +1,3 @@
+com\carbontracker\application\CalculateTripEmissionsUseCaseTest.class
+com\carbontracker\domain\TripTest.class
+com\carbontracker\infrastructure\controller\TripControllerIntegrationTest.class

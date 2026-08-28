@@ -1,0 +1,12 @@
+com\carbontracker\infrastructure\controller\TripController.class
+com\carbontracker\CarbonTrackerServiceApplication.class
+com\carbontracker\domain\VehicleType.class
+com\carbontracker\infrastructure\dto\CalculateTripRequestDto.class
+com\carbontracker\infrastructure\exception\ApiError.class
+com\carbontracker\infrastructure\dto\TripEmissionResponseDto.class
+com\carbontracker\domain\exception\UnsupportedVehicleTypeException.class
+com\carbontracker\infrastructure\exception\GlobalExceptionHandler.class
+com\carbontracker\domain\exception\InvalidDistanceException.class
+com\carbontracker\infrastructure\mapper\TripMapper.class
+com\carbontracker\domain\Trip.class
+com\carbontracker\application\CalculateTripEmissionsUseCase.class
